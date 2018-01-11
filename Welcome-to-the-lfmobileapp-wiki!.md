@@ -1,0 +1,30 @@
+# More than "just another local food app"
+
+## What is "local food"?
+
+Before we can outline specifications for a mobile application (App) that helps people sell, trade, and find local food we need a formal definition of what "local food" is. It's a simple phrase but different people have different ideas about what local food is.
+
+Perhaps the simplest definition of "local food" is any food produced near where it is eaten. By this definition the words "produced" and "near" are open to interpretation. One of the strictest definitions for "local food" is food that is grown, raised, and prepared within a hundred miles of where it is eaten. Our definition of local food is more flexible:
+
+1. Strictly speaking local food _is_ food grown, raised, and prepared near where it is eaten. For our purposes "near" means within about a 100 mile radius or at most a 200 mile radius. This definition of "local food" may be more or less strict than other definitions. See [Local food on Wikipedia](https://en.wikipedia.org/wiki/Local_food) and [the USDA ](https://www.ers.usda.gov/topics/food-markets-prices/local-foods.aspx) for a couple of examples.
+2. Food dishes and food businesses unique to a region are local foods. In Pueblo, Colorado many locally owned restaurants specialize in local dishes like [Sloppers](http://www.allthingspueblo.com/pueblo-slopper/) made with local or regional ingredients like [Pueblo Chile](http://pueblochile.org/)!
+3. Hand crafted "[cottage foods](http://cofarmtomarket.com/value-added-products/cottage-foods/)" and "[artisan](https://www.schoolofartisanfood.org/page/what-is-artisan-food)" foods and beverages are considered "local" as well. In Pueblo locally crafted beers (for adults 21 and over), [Solar Roast Coffee](https://www.solarroast.com/), and potica bread prepared fresh by [Bojon Town](http://krcc.org/post/pueblos-old-bojon-town-celebrates-heritage-eligible-historic-district-designation) residents are a few examples!
+4. While not strictly or always "local" per one or more of the above definitions, food made available to those in need via food pantries, food banks, soup kitchens, and more may be considered "local food". Hungry people need to eat so for many people "local" is less important than "nutritious". So-called "locavores" and "local foodies" have a reputation for being "elitist" or at least unsympathetic to low-income individuals and families, but it doesn't have to be that way.
+
+McDonald's and just about any other large chain restaurant is not "local food". Chain grocery stores offer [Colorado Proud](https://www.colorado.com/association/colorado-proud) and other local or regional foods so technically they may offer some local foods.
+
+In modern society a lot of food is not simply "local" or "not local". The more accurate question is:
+
+_How local is your food?_
+
+However we define "local food" generally the more local the food is the better it is in flavor, nutrition, and much more!
+
+## Another "local food" app?
+
+This is not just another local food app. The vision for the Local Food Mobile App is a community-centric and extensible open source Mobile App designed specifically to enhance the local food community and the local food economy for various regions. The initial version will be specific to Southern Colorado or perhaps the United States more generally, but as an open source App it can be customized for other regions. Other local food apps that exist or have existed were designed and built very quickly as simplistic marketing tools for a specific region and with little regard to usability, maintainability, and potential growth for all current and future stakeholders: food producers, distributors, retailers, consumers, _and_ the App creators and maintainers!
+
+## Is the Local Food Mobile App "free as in beer"?
+
+All software applications have costs associated with creating, running, and maintaining them--even "free" apps. The most obvious cost is time, but other costs include computer hardware or "cloud" infrastructure, internet service, electricity, and so on. In this world almost nothing is _completely_ free, but whenever and however possible the costs will be kept low and will be distributed as equitably as possible.
+
+One of the most significant challenges with "free" and open source apps becomes sustainability. At this early stage the Local Food Mobile App depends heavily on volunteer developers and other volunteer contributions. In the long-term, however, there may be some incentives generated from donations or other source of funds--including revenue from producers, distributors, and retailers who use the app to promote their businesses.
