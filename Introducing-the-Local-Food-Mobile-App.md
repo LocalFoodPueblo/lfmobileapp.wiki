@@ -20,7 +20,7 @@ _How local is your food or beverage?_
 
 However we define "local food" generally the more local the food is the better it is in flavor, nutrition, and much more!
 
-## Another "local food" app?
+## Another local food app?
 
 This is not just another local food app. The vision for the Local Food Mobile App is a community-centric and extensible open source Mobile App designed to enhance the local food community and the local food economy and enable the managing organization(s) and partners to more effectively measure the impact of local food. The initial version will be built to serve Southern Colorado and perhaps other parts of the United States of America, but as an open source App it can be customized for other regions. Other local food apps were designed and built very quickly as elemental marketing tools for a specific region with little regard to potential growth and measurability of local food and the effects it has on all current and future stakeholders: the App creators and maintainers, food producers, distributors, retailers, families, individuals, communities, policy makers, and other individuals or groups.
 
