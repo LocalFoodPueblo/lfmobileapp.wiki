@@ -7,15 +7,16 @@ Before we can outline specifications for a mobile application (App) that helps p
 Perhaps the simplest definition of "local food" is any food produced near where it is eaten. By this definition the words "produced" and "near" are open to interpretation. One of the strictest definitions for "local food" is food that is grown, raised, and prepared within a hundred miles of where it is eaten. Our definition of local food is more flexible:
 
 1. Strictly speaking local food _is_ food grown, raised, and prepared near where it is eaten. For our purposes "near" means within about a 100 mile radius or at most a 200 mile radius. This definition of "local food" may be more or less strict than other definitions. See [Local food on Wikipedia](https://en.wikipedia.org/wiki/Local_food) and [the USDA ](https://www.ers.usda.gov/topics/food-markets-prices/local-foods.aspx) for a couple of examples.
-2. Food dishes and food businesses unique to a region are local foods. In Pueblo, Colorado many locally owned restaurants specialize in local dishes like [Sloppers](http://www.allthingspueblo.com/pueblo-slopper/) made with local or regional ingredients like [Pueblo Chile](http://pueblochile.org/)!
+2. Food dishes and food businesses unique to a region are local foods. In Pueblo, Colorado many locally owned and operated restaurants (small business/"mom and pop" shops) specialize in local dishes like [Sloppers](http://www.allthingspueblo.com/pueblo-slopper/) made with local or regional ingredients like [Pueblo Chile](http://pueblochile.org/)!
 3. Hand crafted "[cottage foods](http://cofarmtomarket.com/value-added-products/cottage-foods/)" and "[artisan](https://www.schoolofartisanfood.org/page/what-is-artisan-food)" foods and beverages are considered "local" as well. In Pueblo locally crafted beers (for adults 21 and over), [Solar Roast Coffee](https://www.solarroast.com/), and potica bread prepared fresh by [Bojon Town](http://krcc.org/post/pueblos-old-bojon-town-celebrates-heritage-eligible-historic-district-designation) residents are a few examples!
-4. While not strictly or always "local" per one or more of the above definitions, food made available to those in need via food pantries, food banks, soup kitchens, and more may be considered "local food". Hungry people need to eat so for many people "local" is less important than "nutritious". So-called "locavores" and "local foodies" have a reputation for being "elitist" or at least unsympathetic to low-income individuals and families, but it doesn't have to be that way.
+4. While not strictly "local" according to one or more of the definitions above, food made available through food pantries, food banks, soup kitchens, and more can be considered "local food". For hungry people local food is far less important than nutritious food. So-called "locavores" and "local foodies" have a reputation for being "elitist" or at least unsympathetic to low-income individuals and families, but it doesn't need to be that way. New programs like [Double Up Food Bucks](https://doubleupcolorado.org/) make accessing fresh local food easier for low income families.
+5. The final item in the list ties into items number 1 and 4 above. Community and school gardens that grow edible or medicinal crops or perhaps have hens (eggs), honeybees (honey), or fish (likely via aquaponics) are special sources of local food.
 
 McDonald's and just about any other large chain restaurant is not "local food". Chain grocery stores offer [Colorado Proud](https://www.colorado.com/association/colorado-proud) and other local or regional foods so technically they may offer some local foods.
 
 In modern society a lot of food is not simply "local" or "not local". The more accurate question is:
 
-_How local is your food?_
+_How local is your food or beverage?_
 
 However we define "local food" generally the more local the food is the better it is in flavor, nutrition, and much more!
 
