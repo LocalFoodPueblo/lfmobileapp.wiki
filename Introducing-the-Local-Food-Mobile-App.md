@@ -2,7 +2,7 @@
 
 ## What is "local food"?
 
-Before we can outline specifications for a mobile application (App) that helps people sell, trade, and find local food we need a formal definition of what "local food" is. It's a simple phrase but different people have different ideas about what local food is.
+Before we can outline specifications for a mobile application (app) that helps people sell, trade, and find local food we need a formal definition of what "local food" is. It's a simple phrase but different people have different ideas about what local food is.
 
 Perhaps the simplest definition of "local food" is any food produced near where it is eaten. By this definition the words "produced" and "near" are open to interpretation. One of the strictest definitions for "local food" is food that is grown, raised, and prepared within a hundred miles of where it is eaten. Our definition of local food is more flexible:
 
