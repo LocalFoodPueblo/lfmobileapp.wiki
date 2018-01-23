@@ -15,7 +15,7 @@ Perhaps the simplest definition of "local food" is any food produced near where 
 
 McDonald's and nearly all other major franchise restaurants are not "local food". Chain grocery stores that offer [Colorado Proud](https://www.colorado.com/association/colorado-proud) and other local or regional foods do technically offer some local foods, but they are less local than local farmer's markets and farm stands.
 
-In modern society a lot of food is not simply **either** "local" **or** "not local". The more accurate question is:
+In modern society a lot of food is not _entirely_ "local" **or** "not local". The more accurate question is:
 
 _How local is your food or beverage?_
 
