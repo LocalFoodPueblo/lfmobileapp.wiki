@@ -19,7 +19,7 @@ In modern society a lot of food is not _entirely_ "local" **or** "not local". Th
 
 _How local is your food or beverage?_
 
-However we define "local food", it generally has better flavor and is healthier for individuals, communities, and the rest of the world!
+However we define _local food_, generally it has better flavor and is healthier for individuals, communities, and the rest of the world!
 
 ## Another local food app?
 
