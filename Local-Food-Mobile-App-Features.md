@@ -1,4 +1,4 @@
-# Basic features of the Local Food Mobile App
+# Features of the Local Food Mobile App
 
 ## Who are the users of the Local Food Mobile App?
 
@@ -24,4 +24,4 @@ The App will be built to collect unique data about each adult End User anonymous
 
 If an End User chooses to supply their email address upon setting up the App, it will **not** be kept and used to subscribe them to any marketing or other communications. Whatever information the user supplies will generate a QR code that will be available via the App (allow them to save it to their phone) and if they supply their email address the QR code also will be sent via email (send QR code as an attachment) as a sort of backup. We will **not** store their email address unless they subscribe separately to email communications and their email address will **not** be tied to their unique QR code/identifying information. In other words, no data collected via the Local Food Mobile App will be associated with their email address because it will not be stored in the Local Food Mobile App database. The "social plugin" might store/use End Users' email address as needed and any user also can subscribe to or unsubscribe from other communications (such as newsletter or marketing emails) separately, possibly via a separate section of the App.
 
-To reiterate, information will be collected from adults (age 18+) only. As such the first question asked upon launch would be, "Are you 18 years of age or older?"
+As mentioned previously, information will be collected from adults (age 18 and over) only. As such the question asked upon first launch of the App will be, "Are you 18 years of age or older?" If the answer is "no" (two options: yes or no) then no more data will be collected about the user. If the answer is "yes" then the first follow-up question will be, "Are you a resident of [region]?" In this question "[region]" is the specific region the App services. It could be a city, county, or other region but it must be clear to the End User what the region is. A map image to show the region might even be shown. If the answer is "no" then someone is assumed to be a visitor but if the response is "yes" then the final initial follow-up question will request a zip code or other regional code (zip codes are in the United States).
