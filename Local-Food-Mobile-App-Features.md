@@ -11,11 +11,11 @@ There will be four types of users of the Local Food Mobile App:
 
 Aside from anonymous End Users all other users will require a login account. Single factor authentication will be the norm, but optional two factor authentication would enhance security for those who desire it. Ideally End Users would have an option to login via third parties (Facebook, Twitter, Google, etc.) the way many other apps and web sites allow. This would encourage participation because many people would rather not have yet another login to keep track of. The "social plugin" for End Users might be built around an existing online communications platform, perhaps one like [Discourse](https://try.discourse.org).
 
-## What data will the app collect?
+## How will different users interact with the App?
 
 ### End Users
 
-The App will be built to collect unique data about each adult End User anonymously, whether each user's identity is entirely anonymous or if they sign-up for the social features of the App. However, many people likely use multiple devices or migrate from one device to another (upgrades or other replacements). As such each user's info may be lost over time _or_ there is the possibility for duplicate information. To mitigate this problem ideally each user would receive a "token" (a unique ID) upon first launch of the App that would tie the information collected via the App to them specifically. This token likely would be a unique QR code image generated from a unique text string. The unique text string could be something like the two digit day of their birth and answers to three different questions. Suggestion questions to generate a unique string of characters are:
+The default mode of the App will be for End Users. The App will be built to collect unique data about each adult End User anonymously, whether each user's identity is entirely anonymous or if they sign-up for the social features of the App. However, many people likely use multiple devices or migrate from one device to another (upgrades or other replacements). As such each user's info may be lost over time _or_ there is the possibility for duplicate information. To mitigate this problem ideally each user would receive a "token" (a unique ID) upon first launch of the App that would tie the information collected via the App to them specifically. This token likely would be a unique QR code image generated from a unique text string. The unique text string could be something like the two digit day of their birth and answers to three different questions. Suggestion questions to generate a unique string of characters are:
 
 * Birth day of the month (not month or year of birth day)
 * Name of favorite color or sound
