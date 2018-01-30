@@ -1,4 +1,4 @@
-# Who are the users of the Local Food Mobile App?
+# Who are the users of the App?
 
 There will be four types of users of the Local Food Mobile App:
 
