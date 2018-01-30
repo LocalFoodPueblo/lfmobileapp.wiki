@@ -11,7 +11,7 @@ There will be four types of users of the Local Food Mobile App:
 
 Aside from anonymous End Users all other users will require a login account. Single factor authentication will be the norm, but optional two factor authentication would enhance security for those who desire it. Ideally End Users would have an option to login via third parties (Facebook, Twitter, Google, etc.) the way many other apps and web sites allow. This would encourage participation because many people would rather not have yet another login to keep track of. The "social plugin" for End Users might be built around an existing online communications platform, perhaps one like [Discourse](https://try.discourse.org).
 
-## What data will be collected from each user?
+## What data will the app collect?
 
 ### End Users
 
@@ -24,4 +24,18 @@ The App will be built to collect unique data about each adult End User anonymous
 
 If an End User chooses to supply their email address upon setting up the App, it will **not** be kept and used to subscribe them to any marketing or other communications. Whatever information the user supplies will generate a QR code that will be available via the App (allow them to save it to their phone) and if they supply their email address the QR code also will be sent via email (send QR code as an attachment) as a sort of backup. We will **not** store their email address unless they subscribe separately to email communications and their email address will **not** be tied to their unique QR code/identifying information. In other words, no data collected via the Local Food Mobile App will be associated with their email address because it will not be stored in the Local Food Mobile App database. The "social plugin" might store/use End Users' email address as needed and any user also can subscribe to or unsubscribe from other communications (such as newsletter or marketing emails) separately, possibly via a separate section of the App.
 
-As mentioned previously, information will be collected from adults (age 18 and over) only. As such the question asked upon first launch of the App will be, "Are you 18 years of age or older?" If the answer is "no" (two options: yes or no) then no more data will be collected about the user. If the answer is "yes" then the first follow-up question will be, "Are you a resident of [region]?" In this question "[region]" is the specific region the App services. It could be a city, county, or other region but it must be clear to the End User what the region is. A map image to show the region might even be shown. If the answer is "no" then someone is assumed to be a visitor but if the response is "yes" then the final initial follow-up question will request a zip code or other regional code (zip codes are in the United States).
+As mentioned previously, information will be collected from adults (age 18 and over) only. The App will ask each user their age and if they respond as under 18 the App will not ask the user any more questions. Rather the App simply will thank them for using the it! If they are 18 or over then the first follow-up question will be, "Are you a resident of [region]?" In this question "[region]" is the specific region the App services. It could be a city, county, or other region but it must be clear to the End User what the region is. A map image to show the region could be displayed. If the answer is "no" then someone is assumed to be a visitor, but if the response is "yes" then the final initial follow-up question will ask which zip code (in the United States) or other regional code the user lives in. The app will allow the users to choose how often they receive notifications, whether they are silent or audible notifications, and ask them other questions related to local food and their eating habits periodically.
+
+### Vendors
+
+The App's default mode is for End Users who wish to find local food, but within the App settings are planned a couple of toggles relating to different modes. The first toggle is a "Quick Mode Switch" toggle which would turn on and off a "User Mode" toggle available in the main menu (versus the settings sub menu) and a "User Mode" toggle within the settings sub-menu. The "User Mode" toggle--no matter where it's accessed from in the app--will allow the user to easily switch between user modes. The user modes correspond to the types of users described previously, but are named differently: the "End User" is described as "Food Seeker", the "Vendor" is described as "Food Distributor", and the "Producer" is described as a "Food Producer". The "Administrator" user mode will be a "hidden" feature that gets activated through a special sequence of events that is at this time not defined (perhaps similar to how its possible to enable Developer Options on Android phones). Maybe it would be enabling and disabling the "Quick Mode Switch" toggle a few times quickly in sequence.
+
+When switched into Vendor ("Food Distributor") mode, food distributors will be able to create an account or login to their account and manage their account and other information within the App.
+
+### Producers
+
+As with the Vendor mode, the Producer ("Food Producer") mode will enable Producers to create an account or login to their account and manage their account and other information within the App.
+
+### Administrators
+
+Administrator mode will enable Administrators login to their account, manage their own and others' accounts,  and manage nearly all other information within the App.
