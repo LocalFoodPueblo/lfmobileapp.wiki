@@ -1,4 +1,4 @@
-# Details about users of the Local Food Mobile App
+# Information about Local Food Mobile App Users
 
 ## Who are the users of the Local Food Mobile App?
 
