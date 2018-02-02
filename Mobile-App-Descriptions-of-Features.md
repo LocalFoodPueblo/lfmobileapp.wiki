@@ -27,12 +27,26 @@ All types of Food Producers may elect to be listed as _Confidential_, which mean
 
 Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
 
-* Groceries
-* Prepared Food and Beverage (Restaurants, etc.)
-* Farm Stands (one or a farmers)
-* Farmer’s Markets (several farmers, local crafts, etc.)
-* Co-operatives and CSAs
+* Indoor Markets (grocery stores)
+* Prepared Food and Beverage (restaurants, etc.)
+* Farm Stands (mostly fresh, local produce)
+* Farmer’s Markets (local farmers/resellers, local crafts, etc.)
+* Co-operatives and CSAs (direct distribution)
 
 ## Food Types
 
 ## Food Map
+
+* Producers
+  * Farms (rural and urban—unofficially distinguished by location)
+  * Gardens (community and personal)
+  * Ranches
+* Traders (Vendors)
+  * Grocers
+  * Farm Stands/Farmer’s Markets
+  * Food Banks/Soup Kitchens
+  * CSAs/Co-ops – Community Supported Agriculture and/or Cooperatives
+  * Meat and Dairy – Meat markets, cheese shops that make cheese, etc.
+  * Cottage Foods (honey, eggs, baked goods, etc.) – Bakeries, etc.
+  * Cooked Foods -- Restaurants, food trucks, etc.
+  * Beverages – Coffee/tea shops, wineries, breweries, etc.
