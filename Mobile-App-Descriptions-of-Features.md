@@ -1,8 +1,14 @@
 # Main Sections of App
 
+Basically all mobile apps have different sections with different purposes and the Local Food Mobile App is no exception. Below is a listing of the main sections found within the app (available from the main screen and/or the menu).
+
 ## User Guides
 
+There will be user guides for each of the three main types of users: End Users (regular users), Vendors (Food Distributor), and Producers (Food Producers). Each guide will include an overview of the App’s features, settings, and simple usage instructions for the App that apply specifically to the type of user corresponding to the App's current operating mode.
+
 ## Food Aid
+
+Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks.
 
 ## Food Growers
 
@@ -15,3 +21,18 @@ A listing of food producers that grow or raise plant-based foods or animal based
 * _Private-Open_ — A small-scale food producer that is owned and managed by a small organization, individual, or family whose facilities might be open to visitors. Their food likely is for personal consumption, but some may be sold, traded, or donated. Their main goal is not to generate revenue.
 * _Private-Confidential_ — A small-scale food producer that is owned and managed by a small organization, individual, or family and whose facilities are private (not open to the public). Their food likely is mainly for personal consumption, but some may be sold, traded, or donated. Their main goal is not to generate revenue.
 
+All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the App administrator (LFP). Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
+
+## Food Traders
+
+Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
+
+* Groceries
+* Prepared Food and Beverage (Restaurants, etc.)
+* Farm Stands (one or a farmers)
+* Farmer’s Markets (several farmers, local crafts, etc.)
+* Co-operatives and CSAs
+
+## Food Types
+
+## Food Map
