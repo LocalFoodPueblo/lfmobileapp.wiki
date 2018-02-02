@@ -1,6 +1,6 @@
-# Main Sections of App
+# Main Sections of the App
 
-Basically all mobile apps have different sections with different purposes and the Local Food Mobile App is no exception. Below is a listing of the main sections found within the app (available from the main screen and/or the menu).
+All mobile apps have different sections with different purposes and the Local Food Mobile App is no exception. Below is a listing of the main sections found within the app (available from the main screen and/or the menu).
 
 ## User Guides
 
@@ -50,3 +50,43 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
   * Cottage Foods (honey, eggs, baked goods, etc.) – Bakeries, etc.
   * Cooked Foods -- Restaurants, food trucks, etc.
   * Beverages – Coffee/tea shops, wineries, breweries, etc.
+
+## Grow Food
+
+Includes subsections listing:
+
+* _School and community gardens_ (both Open and Confidential gardens except Confidential gardens will not have address or contact information listed)
+* _Sources of seeds, plant starts, other food growing supplies_ (this may include partners or advertisers of the managing organization)
+* _Relevant food growing events_ - Gardening classes and more
+
+## Events
+
+An updated calendar of local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more.
+
+## Glossary
+
+A glossary of terms such as “local food”, “regional food”, “hyperlocal food”, “SNAP”, “Double Up Food Bucks”, “CSA” and more.
+
+## About Us
+
+A few word's about the managing organization's mission or work, ways to contact it, an option to sign up for a monthly newsletter and important announcements, and a link to the organization's main web site.
+
+## Gratitude
+
+A "Thank You" message from the managing organization to the App users and a link to donate and to help support the App and related projects.
+
+## App Settings
+
+A section where users can enable or disable App settings including location services (GPS/other) and notifications (maybe change languages, enable/disable offline mode).
+
+## Account Profile
+
+A section where users can manage user account details or social media/forum settings.
+
+## Partners
+
+Organizations and businesses that partner with the managing organization to make the App and other services possible.
+
+## Terms/Privacy Policy
+
+The obligatory terms and conditions and privacy policy governing use of the App.
