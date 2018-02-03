@@ -4,11 +4,11 @@ All mobile apps have different sections with different purposes and the Local Fo
 
 ## User Guides
 
-There will be user guides for each of the three main types of users: End Users (regular users), Vendors (Food Distributor), and Producers (Food Producers). Each guide will include an overview of the App’s features, settings, and simple usage instructions for the App that apply specifically to the type of user corresponding to the App's current operating mode.
+There will be user guides for each of the three main types of users: End Users (regular users), Vendors (Food Distributor or "Food Trader" as described in the App), and Producers (Food Producers). Each guide will include an overview of the App’s features, settings, and simple usage instructions for the App that apply specifically to the type of user corresponding to the App's current operating mode.
 
 ## Food Aid
 
-Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks.
+Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks. Along with a listing the desire is to have a map that shows their locations. It would be similar to the [Pueblo Food Finder](http://arcg.is/1NkfYks).
 
 ## Food Growers
 
@@ -21,7 +21,7 @@ A listing of food producers that grow or raise plant-based foods or animal based
 * _Private-Open_ — A small-scale food producer that is owned and managed by a small organization, individual, or family whose facilities might be open to visitors. Their food likely is for personal consumption, but some may be sold, traded, or donated. Their main goal is not to generate revenue.
 * _Private-Confidential_ — A small-scale food producer that is owned and managed by a small organization, individual, or family and whose facilities are private (not open to the public). Their food likely is mainly for personal consumption, but some may be sold, traded, or donated. Their main goal is not to generate revenue.
 
-All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the App administrator (LFP). Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
+All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the administrator users. Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
 
 ## Food Traders
 
@@ -45,7 +45,7 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
   * Grocers
   * Farm Stands/Farmer’s Markets
   * Food Banks/Soup Kitchens
-  * CSAs/Co-ops – Community Supported Agriculture and/or Cooperatives
+  * CSAs/Co-ops — Community Supported Agriculture and/or Cooperatives
   * Meat and Dairy – Meat markets, cheese shops that make cheese, etc.
   * Cottage Foods (honey, eggs, baked goods, etc.) – Bakeries, etc.
   * Cooked Foods -- Restaurants, food trucks, etc.
@@ -55,17 +55,17 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 Includes subsections listing:
 
-* _School and community gardens_ (both Open and Confidential gardens except Confidential gardens will not have address or contact information listed)
-* _Sources of seeds, plant starts, other food growing supplies_ (this may include partners or advertisers of the managing organization)
-* _Relevant food growing events_ - Gardening classes and more
+* _School and community gardens_ — Both Open and Confidential gardens, but Confidential gardens will not have address or contact information listed (only a "code name" and zip or area code).
+* _Sources of seeds, plant starts, other food growing supplies_ — This may include partners or advertisers of the managing organization.
+* _Relevant food growing events_ — Gardening classes and more.
 
 ## Events
 
-An updated calendar of local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more.
+An updated calendar of local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more. Each event may link to the location of the event on a map.
 
 ## Glossary
 
-A glossary of terms such as “local food”, “regional food”, “hyperlocal food”, “SNAP”, “Double Up Food Bucks”, “CSA” and more.
+A glossary of terms such as "local food", "regional food", "hyperlocal food", "[SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap)", "[Double Up Food Bucks](https://doubleupcolorado.org/)", "CSA" and more.
 
 ## About Us
 
