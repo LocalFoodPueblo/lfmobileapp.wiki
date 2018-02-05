@@ -23,17 +23,20 @@ A listing of food producers that grow or raise plant-based foods or animal based
 
 All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the administrator users. Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
 
-## Food Traders (includes value-added cottage, artisan, or independent restaurant/cafe/etc. foods)
+## Food Traders (includes value-added cottage and artisan foods and independent restaurants/cafes/etc.)
 
 Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
 
 * Indoor Markets (grocery stores)
-* Prepared Food and Beverage (restaurants, etc.)
-* Farm Stands (mostly fresh, local produce)
-* Farmer’s Markets (local farmers/resellers, local crafts, etc.)
+* Ready to Eat (restaurants, cafes, coffee shops, breweries, etc.)
+* Farm Stands (one or two vendors with mostly fresh, local produce)
+* Farmer’s Markets (several local and regional farmers/distributors, local crafts, etc.)
 * Co-operatives and CSAs (direct distribution)
+* Food Hubs and Other (regional distributors)
 
 ## Food Types
+
+
 
 ## Food Map
 
@@ -51,33 +54,33 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
   * Cooked Foods -- Restaurants, food trucks, etc.
   * Beverages – Coffee/tea shops, wineries, breweries, etc.
 
-## Grow Food
+## Grow and Prepare Food
 
 Includes subsections listing:
 
 * _School and community gardens_ — Both Open and Confidential gardens, but Confidential gardens will not have address or contact information listed (only a "code name" and zip or area code).
 * _Sources of seeds, plant starts, other food growing supplies_ — This may include partners or advertisers of the managing organization.
-* _Relevant food growing events_ — Gardening classes and more.
+* _Food growing/preparation events_ — Gardening classes, wild crafting/foraging, cooking classes, and more.
 
 ## Events
 
-An updated calendar of local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more. Each event may link to the location of the event on a map.
+An calendar of upcoming local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more. Each event may link to the location of the event on a map.
 
 ## Glossary
 
-A glossary of terms such as "local food", "regional food", "hyperlocal food", "[SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap)", "[Double Up Food Bucks](https://doubleupcolorado.org/)", "CSA" and more.
+A glossary of terms such as "local food", "regional food", "hyperlocal food", "[SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap)", "[Double Up Food Bucks](https://doubleupcolorado.org/)", "CSA" and more. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
 
 ## About Us
 
-A few word's about the managing organization's mission or work, ways to contact it, an option to sign up for a monthly newsletter and important announcements, and a link to the organization's main web site.
+A few words about the managing organization's mission or work, an option to sign up for a monthly newsletter and important announcements, ways to contact the organization or get involved (volunteer opportunities or other--perhaps a link to this information on the web site), and a link to the organization's web site (home page). Section also will include a brief "Thank You" along with a link to the "Gratitude" section described below. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
 
 ## Gratitude
 
-A "Thank You" message from the managing organization to the App users and a link to donate and to help support the App and related projects.
+A "Thank You" message from the managing organization to the App users and a link to donate and to help support the App and related projects. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
 
 ## App Settings
 
-A section where users can enable or disable App settings including location services (GPS/other) and notifications (maybe change languages, enable/disable offline mode).
+A section where users can enable or disable App settings including location services (GPS/other), notifications (maybe change languages, enable/disable offline mode), language (if app is designed to be multi-lingual) and more.
 
 ## Account Profile
 
@@ -85,7 +88,7 @@ A section where users can manage user account details or social media/forum sett
 
 ## Partners
 
-Organizations and businesses that partner with the managing organization to make the App and other services possible.
+Organizations and businesses that partner with the managing organization to make the App and other services possible. This might also list all sponsors and/or advertisers and distinguish them appropriately in the listing.
 
 ## Terms/Privacy Policy
 
