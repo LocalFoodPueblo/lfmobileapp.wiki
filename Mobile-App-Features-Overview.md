@@ -58,13 +58,13 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 Includes subsections listing:
 
-* _School and community gardens_ — Both Open and Confidential gardens, but Confidential gardens will not have address or contact information listed (only a "code name" and zip or area code).
-* _Sources of seeds, plant starts, other food growing supplies_ — This may include partners or advertisers of the managing organization.
+* _School and community gardens_ — Both Open and Confidential gardens, but Confidential gardens will not list address or contact information (only a "code name" and zip or area code).
+* _Growing and preparation supplies_ — This may include partners or advertisers of the managing organization.
 * _Food growing/preparation events_ — Gardening classes, wild crafting/foraging, cooking classes, and more.
 
 ## Events
 
-An calendar of upcoming local food events including festivals, documentary showings, gardening classes, cooking and canning classes, plant sales and more. Each event may link to the location of the event on a map.
+An calendar of upcoming local food events including festivals, documentary showings, gardening classes, special garden events, cooking and canning classes, plant sales and more. Each event may link to the location of the event on a map.
 
 ## Glossary
 
@@ -72,7 +72,7 @@ A glossary of terms such as "local food", "regional food", "hyperlocal food", "[
 
 ## About Us
 
-A few words about the managing organization's mission or work, an option to sign up for a monthly newsletter and important announcements, ways to contact the organization or get involved (volunteer opportunities or other--perhaps a link to this information on the web site), and a link to the organization's web site (home page). Section also will include a brief "Thank You" along with a link to the "Gratitude" section described below. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
+A few words about the managing organization's mission or work, an option to sign up for a monthly newsletter and important announcements, ways to contact the organization or get involved (volunteer or other opportunities--perhaps a link to this information on the web site), and a link to the organization's web site (home page). Section also will include a brief "Thank You" along with a link to the "Gratitude" section described below. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
 
 ## Gratitude
 
