@@ -2,9 +2,9 @@
 
 There will be four types of users of the Local Food Mobile App:
 
-1. **End User** - End Users will use the App to find food. Most users will be End Users and they may be anonymous or create an account to enable social network-like features within the App (pending support for such a feature).
-2. **Vendor** - Vendors are users with a primary role of distributing _local food_ (see [intro page of wiki](Introducing-the-Local-Food-Mobile-App) for definition) either directly to those who will consume it or to intermediaries (stores, restaurants, etc.).
-3. **Producer** - Producers are users with a primary role of producing--growing or raising--local food whatever its scale (commercial, community, etc.) and whatever type of food it is--plant, fungi, or animal-derived (meat, dairy, honey, etc.).
+1. **End User** ("Food Seeker") - End Users will use the App to find food. Most users will be End Users and they may be anonymous or create an account to enable social network-like features within the App (pending support for such a feature).
+2. **Vendor** ("Food Traders") - Vendors are users with a primary role of distributing _local food_ (see [intro page of wiki](Introducing-the-Local-Food-Mobile-App) for definition) either directly to those who will consume it or to intermediaries (stores, restaurants, etc.).
+3. **Producer** ("Food Producers") - Producers are users with a primary role of producing--growing or raising--local food whatever its scale (commercial, community, etc.) and whatever type of food it is--plant, fungi, or animal-derived (meat, dairy, honey, etc.).
 4. **Administrator** - A "master" Administrator will have access to everything (manage all users and data) and "limited" administrators will have access to various management functions. Few Administrator users will exist.
 
 Aside from anonymous End Users all other users will require a login account. Single factor authentication will be the norm, but optional two factor authentication would enhance security for those who desire it. Ideally End Users would have an option to login via third parties (Facebook, Twitter, Google, etc.) the way many other apps and web sites allow. This would encourage participation because many people would rather not have yet another login to keep track of. The "social plugin" for End Users might be built around an existing online communications platform, perhaps one like [Discourse](https://try.discourse.org).
