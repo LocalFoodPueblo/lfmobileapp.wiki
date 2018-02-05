@@ -40,6 +40,8 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 ## Food Map
 
+This is literally a map of places that produce, sell, trade, or give away "local" food (see our definition in Wiki [introduction](Introducing-the-Local-Food-Mobile-App)). If possible, it should utilize the Google Maps API and enable filtering by specific categories. Current categories are listed below. New categories should be easily added or existing categories renamed/updated.
+
 * Producers
   * Farms (rural and urban—unofficially distinguished by location)
   * Gardens (community and personal)
@@ -50,9 +52,19 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
   * Food Banks, Pantries, and Soup Kitchens
   * CSAs/Co-ops — Community Supported Agriculture and/or Cooperatives
   * Meat and Dairy – Meat markets, shops that make or process dairy products, etc.
-  * Cottage Foods – Bakeries, etc.
+  * Cottage/Artisan Foods – Bakeries, etc.
   * Cooked Foods - Restaurants, food trucks, etc.
   * Beverages – Coffee/tea shops, wineries, breweries, etc.
+* Events
+  * Documentary Showings
+  * Celebration Events (openings, festivals, etc.)
+  * Gardening Classes
+  * Farming Classes
+  * Cooking/Preserving Classes
+  * Nutrition Classes
+  * Fundraisers (for gardens, etc.)
+  * Other Classes
+  * Other
 
 ## Grow and Prepare Food
 
