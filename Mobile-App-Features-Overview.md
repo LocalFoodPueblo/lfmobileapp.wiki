@@ -8,11 +8,11 @@ There will be user guides for each of the three main types of users: End Users (
 
 ## Food Aid
 
-Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks. Along with a listing the desire is to have a map that shows their locations. It would be similar to the [Pueblo Food Finder](http://arcg.is/1NkfYks).
+Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks. Along with a listing the desire is to have a map that shows their locations. It would be similar to the [Pueblo Food Finder](http://arcg.is/1NkfYks). Moreover, this section also will list information about applying for government sponsored assistance programs (like SNAP and WIC), basic requirements, and how to apply for them or get more information about them.
 
-## Food Growers
+## Food Growers (raw, unprepared food producers)
 
-A listing of food producers that grow or raise plant-based foods or animal based foods categorized as follows:
+A listing of food producers that grow or raise plant-based foods or animal based foods. Food growers are categorized as follows:
 
 * _Commercial-Primary_ — A local, privately held or co-operative for-profit business entity with the primary goals of generating revenue from food production and sales and being mostly self-sufficient in its operations. The socioeconomic environment may make self-sufficiency difficult to achieve, but it is the ideal.
 * _Commercial-Secondary_ — A local, privately held or co-operative business entity—possibly a non-profit or hybrid entity such as a [public benefit corporation](https://www.sos.state.co.us/pubs/business/FAQs/pbc.html) or [L3C](https://www.denverpost.com/2011/08/19/how-to-profit-from-doing-good/)—operating with a non-primary goal of generating revenue from food production and sales. The organization likely is mission-based with a goal of financial sustainability.
@@ -23,7 +23,7 @@ A listing of food producers that grow or raise plant-based foods or animal based
 
 All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the administrator users. Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
 
-## Food Traders
+## Food Traders (includes value-added cottage, artisan, or independent restaurant/cafe/etc. foods)
 
 Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
 
