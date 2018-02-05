@@ -23,7 +23,7 @@ A listing of food producers that grow or raise plant-based foods or animal based
 
 All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the administrator users. Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
 
-## Food Traders (includes producers of cottage foods and artisan foods and independent restaurants/cafes/etc.)
+## Food Traders (includes producers of [cottage foods](https://www.colorado.gov/pacific/cdphe/cottage-foods-eligible-foods)/[artisan foods](https://www.schoolofartisanfood.org/page/what-is-artisan-food) and independent restaurants, etc.)
 
 Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
 
