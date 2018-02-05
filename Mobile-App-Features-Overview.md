@@ -8,9 +8,9 @@ There will be user guides for each of the three main types of users: End Users (
 
 ## Food Aid
 
-Includes a listing of food banks, soup kitchens, and places that accept low income benefits like SNAP and Double Up Food Bucks. Along with a listing the desire is to have a map that shows their locations. It would be similar to the [Pueblo Food Finder](http://arcg.is/1NkfYks). Moreover, this section also will list information about applying for government sponsored assistance programs (like SNAP and WIC), basic requirements, and how to apply for them or get more information about them.
+Includes a listing of food banks, soup kitchens, and places that accept low income benefits (like [SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap) and [Double Up Food Bucks](https://doubleupcolorado.org)). Along with a listing the desire is to have a map that shows their locations. It would be similar to the [Pueblo Food Finder](http://arcg.is/1NkfYks). Moreover, this section also will include information about government sponsored assistance programs (like SNAP and WIC in the USA), basic requirements, and how to apply for them or get more information about them.
 
-## Food Growers (raw, unprepared food producers)
+## Food Growers (unprepared food producers)
 
 A listing of food producers that grow or raise plant-based foods or animal based foods. Food growers are categorized as follows:
 
@@ -23,12 +23,12 @@ A listing of food producers that grow or raise plant-based foods or animal based
 
 All types of Food Producers may elect to be listed as _Confidential_, which means their detailed location, contact information, and any related specific information will not be listed publicly in the app. Such information will be available only to the App user and the administrator users. Only a name that uniquely identifies the Producer and a zip code will be listed in the app for Confidential Producer users. This may be particularly desirable for Food Producers that do not sell directly to the end consumers. Food Producers might alternatively list Food Distributors or "Food Traders" as listed in the App (described below) for interested End Users to contact to inquire about obtaining food.
 
-## Food Traders (includes value-added cottage and artisan foods and independent restaurants/cafes/etc.)
+## Food Traders (includes producers of cottage foods and artisan foods and independent restaurants/cafes/etc.)
 
 Places to buy or trade for food categorized by (descriptions listed under Food Map later in the outline):
 
 * Indoor Markets (grocery stores)
-* Ready to Eat (restaurants, cafes, coffee shops, breweries, etc.)
+* Ready to Eat Foods (restaurants, cafes, coffee shops, breweries, etc.)
 * Farm Stands (one or two vendors with mostly fresh, local produce)
 * Farmer’s Markets (several local and regional farmers/distributors, local crafts, etc.)
 * Co-operatives and CSAs (direct distribution)
@@ -47,11 +47,11 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 * Traders (Vendors)
   * Grocers
   * Farm Stands/Farmer’s Markets
-  * Food Banks/Soup Kitchens
+  * Food Banks, Pantries, and Soup Kitchens
   * CSAs/Co-ops — Community Supported Agriculture and/or Cooperatives
-  * Meat and Dairy – Meat markets, cheese shops that make cheese, etc.
-  * Cottage Foods (honey, eggs, baked goods, etc.) – Bakeries, etc.
-  * Cooked Foods -- Restaurants, food trucks, etc.
+  * Meat and Dairy – Meat markets, shops that make or process dairy products, etc.
+  * Cottage Foods – Bakeries, etc.
+  * Cooked Foods - Restaurants, food trucks, etc.
   * Beverages – Coffee/tea shops, wineries, breweries, etc.
 
 ## Grow and Prepare Food
@@ -68,7 +68,7 @@ An calendar of upcoming local food events including festivals, documentary showi
 
 ## Glossary
 
-A glossary of terms such as "local food", "regional food", "hyperlocal food", "[SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap)", "[Double Up Food Bucks](https://doubleupcolorado.org/)", "CSA" and more. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
+A glossary of terms such as "local food", "regional food", "hyperlocal food", "[SNAP](https://www.colorado.gov/pacific/cdhs/supplemental-nutrition-assistance-program-snap)", "[Double Up Food Bucks](https://doubleupcolorado.org)", "CSA" and more. This might simply be a link to a web page on the managing organization's web site or somehow pull the main content of it minus specific branding on the web site.
 
 ## About Us
 
