@@ -32,7 +32,7 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 * Farm Stands (one or two vendors with mostly fresh, local produce)
 * Farmer’s Markets (several local and regional farmers/distributors, local crafts, etc.)
 * Co-operatives and CSAs (direct distribution)
-* Food Hubs and Other (regional distributors)
+* Food Hubs and Other (local/regional distributors)
 
 ## Food Types
 
