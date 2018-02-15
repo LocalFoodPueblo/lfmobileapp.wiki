@@ -36,4 +36,4 @@ As with the Vendor mode, the Producer ("Food Producer") mode will enable Produce
 
 ## Administrators
 
-Administrator mode will enable Administrators login to their account, manage their own and others' accounts,  and manage nearly all other information within the App.
+Administrator mode will enable Administrators login to their account, manage their own and others' accounts,  and manage nearly all other information within the App. As mentioned at the beginning of this document, a "master" Administrator will have access to everything (manage all users and data) and "limited" administrators will have access to various management functions within the App. Such functions will include such things as approving and suspending Vendor and Producer accounts and information within the App, editing Vendor and Producer information within the App, and updating the Calendar and other sections of the App.
