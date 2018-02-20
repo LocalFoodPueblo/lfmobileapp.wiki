@@ -36,23 +36,31 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 ## Food Types
 
-Categories available for defining what makes vendors' foods local:
+Food types are different categories for classifying food sold by vendors or produced by farms, ranches, gardens, and homesteads. All categories ought to be easily customizable by the master admin user(s) (can edit, add, or delete--if there is no food categorized under a category--as many categories as desired).
+
+Some initial categories available for defining what makes vendors' foods local include the following:
 
 * Food bank or pantry or soup kitchen (regional food available periodically or seasonally)
 * Food made with locally produced (grown or raised in the region) ingredients
 * Food dishes that are native to, traditional, and/or unique to the region (like the [Slopper](http://www.allthingspueblo.com/pueblo-slopper/))
 * Food products that are hand-crafted in the region
-  * Cottage foods
-  * Artisan foods such as:
+  * [Cottage foods](http://cofarmtomarket.com/value-added-products/cottage-foods)
+  * [Artisan foods](https://www.schoolofartisanfood.org/page/what-is-artisan-food) -- Some examples:
     * Freshly roasted coffee
     * Locally brewed alcoholic beverages (adult consumption only, license to sell required), etc.
 * Locally sourced food available seasonally
 * Locally sourced food available all year long
 
-Main categories of fresh local/regional food available:
+Some main categories of fresh local/regional food available:
 
 * Produce (grown in a designated environment or medium)
-* Meat
+  * Fruit (culinary)
+  * Vegetable (culinary)
+  * Fungus (mushrooms)
+* Meat (beef)
+* Poultry (chicken)
+* Fish
+* Honey
 * Dairy
   * Bovine (cow)
   * Goat ([more info](https://draxe.com/goat-milk))
