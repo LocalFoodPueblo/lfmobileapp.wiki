@@ -77,9 +77,9 @@ Additional categories for types of food (producers):
 
 * Conventionally Grown or Raised
 * Certified Organic
-* Naturally Grown or Raised (not certified organic, but synthetic pesticide free, etc.)
+* Naturally Grown or Raised (no synthetic pesticides or fertilizers, no added hormones, etc.)
 * Grass Fed (beef)
-* Free Range (chickens or hens/eggs, perhaps turkeys, etc.)
+* Free Range (chickens or hens/[eggs](http://www.chatelaine.com/food/kitchen-tips/types-of-eggs), perhaps turkeys, etc.)
 * Non-GMO
 * Non-GMO Certified ([non-GMO Project](https://www.nongmoproject.org) or other)
 
