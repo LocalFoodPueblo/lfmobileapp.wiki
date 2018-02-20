@@ -36,6 +36,33 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 ## Food Types
 
+Categories available for defining what makes vendors' foods local:
+
+* Food bank or pantry or soup kitchen (regional food available periodically or seasonally)
+* Food made with locally produced (grown or raised in the region) ingredients
+* Food dishes that are native to, traditional, and/or unique to the region (like the [Slopper]())
+* Food products that are hand-crafted (cottage or artisan foods) in the region
+  * Cottage foods
+  * Artisan foods
+  * Freshly roasted coffee
+  * Locally brewed alcoholic beverages (adult consumption only, license to sell required), etc.
+* Locally source food available seasonally
+* Local food available all year long
+
+Main categories of fresh local/regional food available:
+
+* Produce (grown in a designated environment or medium)
+* Meat
+* Local dairy, etc.
+* [In progress]
+
+Additional categories for types of food (producers):
+
+* Conventionally Grown or Raised
+* Certified Organic
+* Naturally Grown or Raised (not certified organic, but synthetic pesticide free, etc.)
+* Grass Fed (beef)
+* Free Range (chickens or hens/eggs, perhaps turkeys, etc.)
 
 
 ## Food Map
