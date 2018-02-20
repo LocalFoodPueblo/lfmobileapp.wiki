@@ -36,13 +36,13 @@ Places to buy or trade for food categorized by (descriptions listed under Food M
 
 ## Food Types
 
-Food types are different categories for classifying food sold by vendors or produced by farms, ranches, gardens, and homesteads. All categories ought to be easily customizable by the master admin user(s) (can edit, add, or delete--if there is no food categorized under a category--as many categories as desired).
+Food types are different categories for classifying food sold by vendors or produced by farms, ranches, and gardens. All categories ought to be easily customizable by the master admin user(s) (can edit, add, or delete--if there is no food categorized under a category--as many categories as desired).
 
 Some initial categories available for defining what makes vendors' foods local include the following:
 
 * Food bank or pantry or soup kitchen (regional food available periodically or seasonally)
-* Food made with locally produced (grown or raised in the region) ingredients
-* Food dishes that are native to, traditional, and/or unique to the region (like the [Slopper](http://www.allthingspueblo.com/pueblo-slopper/))
+* Food made with locally sourced ingredients (grown or raised in the region)
+* Food dishes that are native, traditional, and/or unique to the region (like the [Slopper](http://www.allthingspueblo.com/pueblo-slopper/))
 * Food products that are hand-crafted in the region
   * [Cottage foods](http://cofarmtomarket.com/value-added-products/cottage-foods)
   * [Artisan foods](https://www.schoolofartisanfood.org/page/what-is-artisan-food) -- Some examples:
@@ -57,6 +57,7 @@ Some main categories of fresh local/regional food available:
   * Fruit (culinary)
   * Vegetable (culinary)
   * Fungus (mushrooms)
+* Grain
 * Meat (beef)
 * Poultry (chicken)
 * Eggs ([more info](http://www.chatelaine.com/food/kitchen-tips/types-of-eggs))
@@ -75,7 +76,7 @@ Some main categories of fresh local/regional food available:
 
 Additional categories for types of food (producers):
 
-* Conventionally Grown or Raised
+* Conventionally Grown or Raised (might use synthetic pesticides or fertilizers, GMOs, etc.)
 * Certified Organic
 * Naturally Grown or Raised (no synthetic pesticides or fertilizers, no added hormones, etc.)
 * Grass Fed (beef)
@@ -85,7 +86,7 @@ Additional categories for types of food (producers):
 
 ## Food Map
 
-This is literally a map of places that produce, sell, trade, or give away "local" food (see our definition in Wiki [introduction](Introducing-the-Local-Food-Mobile-App)). If possible, it should utilize the Google Maps API and enable filtering by specific categories. Current categories are listed below. New categories should be easily added or existing categories renamed/updated.
+This literally is a map of places that produce, sell, trade, or give away local food (see our definition in Wiki [introduction](Introducing-the-Local-Food-Mobile-App)). If possible, it should utilize the Google Maps API and enable filtering by specific categories. Current categories are listed below. New categories should be easily added or existing categories renamed/updated.
 
 * Producers
   * Farms (rural and urban—unofficially distinguished by location)
