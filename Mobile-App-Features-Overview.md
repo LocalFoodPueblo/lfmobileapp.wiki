@@ -41,19 +41,24 @@ Categories available for defining what makes vendors' foods local:
 * Food bank or pantry or soup kitchen (regional food available periodically or seasonally)
 * Food made with locally produced (grown or raised in the region) ingredients
 * Food dishes that are native to, traditional, and/or unique to the region (like the [Slopper](http://www.allthingspueblo.com/pueblo-slopper/))
-* Food products that are hand-crafted (cottage or artisan foods) in the region
+* Food products that are hand-crafted in the region
   * Cottage foods
-  * Artisan foods
-  * Freshly roasted coffee
-  * Locally brewed alcoholic beverages (adult consumption only, license to sell required), etc.
-* Locally source food available seasonally
-* Local food available all year long
+  * Artisan foods such as:
+    * Freshly roasted coffee
+    * Locally brewed alcoholic beverages (adult consumption only, license to sell required), etc.
+* Locally sourced food available seasonally
+* Locally sourced food available all year long
 
 Main categories of fresh local/regional food available:
 
 * Produce (grown in a designated environment or medium)
 * Meat
-* Local dairy, etc.
+* Dairy
+  * Bovine (cow)
+  * Goat ([more info](https://draxe.com/goat-milk))
+  * Pasteurized ([more info](https://westerndairyassociation.org/dairy-farms/how-milk-goes-from-our-cows-to-your-table))
+  * Raw ([more info](https://www.realmilk.com))
+  * Other
 * [In progress]
 
 Additional categories for types of food (producers):
