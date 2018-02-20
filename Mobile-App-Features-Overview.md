@@ -59,6 +59,10 @@ Some main categories of fresh local/regional food available:
   * Fungus (mushrooms)
 * Meat (beef)
 * Poultry (chicken)
+* Eggs ([more info](http://www.chatelaine.com/food/kitchen-tips/types-of-eggs))
+  * Chicken
+  * Duck
+  * Other
 * Fish
 * Honey
 * Dairy
