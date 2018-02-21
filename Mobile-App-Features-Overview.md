@@ -48,7 +48,7 @@ Some initial categories available for defining what makes vendors' foods local i
   * [Artisan foods](https://www.schoolofartisanfood.org/page/what-is-artisan-food) -- Some examples:
     * Freshly roasted coffee
     * Locally brewed alcoholic beverages (adult consumption only, license to sell required), etc.
-* Locally sourced food available seasonally
+* Locally sourced food available seasonally or periodically
 * Locally sourced food available all year long
 
 Some main categories of fresh local/regional food available:
